@@ -7,8 +7,8 @@ const myWhishList = [];
 console.log("Welcome to the your Shopee Cart!");
 
 //criando dois itens
-const item1 = await createItem("Funko pop DEEPY KPOP demon hunters", 190.99, 1);
-const item2 = await createItem("Funko pop Mira KPOP demon hunters", 199.99, 3);
+const item1 = await createItem("Lego Star Wars Millenium Falcon", 499.99, 1);
+const item2 = await createItem("Lego Star Wars Millenium Falcon", 499.99, 3);
 
 // adicionei dois itens ao carrinho
 await cartService.addItem(myCart, item1);
